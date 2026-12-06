@@ -9,9 +9,11 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "testrun": "vitest run",
-    "test": "vitest"
+    "test": "vitest",
+    "server": "tsx watch src/server/server"
   },
   "dependencies": {
+    "express": "^5.3.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "zod": "^4.6.7"
@@ -20,12 +22,16 @@
     "@babel/core": "^7.29.7",
     "@rolldown/plugin-babel": "^0.2.3",
     "@types/babel__core": "^7.20.5",
-    "@types/node": "^24.13.3",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.4",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
+    "@types/supertest": "^7.2.1",
     "@vitejs/plugin-react": "^6.1.1",
     "babel-plugin-react-compiler": "^1.0.0",
     "oxlint": "^1.81.0",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
     "typescript": "~6.0.2",
     "vite": "^8.3.0",
     "vitest": "^5.1.2"
