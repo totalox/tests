@@ -1,4 +1,13 @@
 # VITEST TDD
+- @/server/utils
 
-- @/utils
+# SUPERTEST
+- @/server/utils
+
+# ZOD
+- @/server/schemas
+
+# DATABASE WITH DRIZZLE (PG)
+- @/server/test
+- @/server/db
 

@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: vitest-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: vitest
+      POSTGRES_USER: vitest
+      POSTGRES_PASSWORD: vitest
+    ports:
+      - "5432:5432"
+    volumes:
+      - vitest-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vitest -d vitest"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  vitest-postgres-data:

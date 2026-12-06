@@ -2,7 +2,7 @@ import { z } from "zod";
 
 export const User = z.object({
   name: z.string().trim().min(2, "Name need 2 or more caracters"),
-  email: z.email("Need be a email valid").trim(),
+  email: z.string().trim().email("Need be a email valid"),
   password: z
     .string()
     .trim()
