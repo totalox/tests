@@ -15,3 +15,5 @@ describe("test describe", () => {
     expect(test(arg)).toThrow(console.log(" Test "));
   });
 });
+
+// TIP, use @ts-expect-error for ignore Typescript problems
