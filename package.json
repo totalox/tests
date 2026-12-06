@@ -9,11 +9,12 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "testrun": "vitest run",
-    "test": "vitest" 
+    "test": "vitest"
   },
   "dependencies": {
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
